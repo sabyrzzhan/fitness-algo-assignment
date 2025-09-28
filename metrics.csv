@@ -1,0 +1,4 @@
+algorithm,n,trial,time_ms,max_depth,comparisons,allocations
+mergesort,10000,1,8,9,143919,0
+mergesort,10000,2,2,9,143749,0
+mergesort,10000,3,6,9,143528,0
